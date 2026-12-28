@@ -11,7 +11,7 @@ license: MIT
 compatibility: Requires Python 3.10+ with Pillow for local PNG rendering; optional host image-generation tools when available.
 metadata:
   author: yihang
-  version: "1.3.2"
+  version: "1.3.3"
   product: Idea to Visual
   product_alias: Yihang Idea to Visual
 ---
@@ -47,7 +47,7 @@ Core promise: the user focuses on thinking and expression; this skill handles th
 10. Do not invent citations or ship copyrighted full books in the public repo. Prefer method cards; mark unverified claims as uncertain.
 11. Thought Reviewer may be **skipped** when the user asks to go straight to polish. Never force multi-round debate.
 12. Photo-to-Poster: **one photo → one poster**; never collage/grid/merge photos; top band uses real source pixels; default canvas 1080×1440 (3:4).
-13. Cover **and** body share one background-plate policy. User uploaded a photo → offer **original plate + processed plate** (both). No upload → **default processed plate only**, never a fake original. See [photo-background.md](references/photo-background.md).
+13. Cover **and** body share one background-plate policy. User uploaded a photo → offer **original plate + processed plate** (both). No upload → **default processed plate only**, never a fake original. Prompt processing stays optional-on-capability: if the host has an image tool, use it; if not, disclose, use local plates, and continue. See [photo-background.md](references/photo-background.md).
 
 ## Progressive references
 
@@ -153,9 +153,9 @@ Details: [references/title-generation.md](references/title-generation.md)
 4. Analyze theme + brand kit + **pixel-level** design language of loaded refs (or disclose no-ref branch).
 5. Propose **3 structurally distinct** cover directions (not recolors). Each logs REF-ids used + borrowed language. Content-driven styles; keep the three-direction mechanism.
 6. Produce three full cover previews; iterate; lock cover; ask before STEP 04. Do not alter locked article/title.
-7. Background plates (`scripts/prepare_photo_background.py`): if the user uploaded a photo, cover and body use it — produce **original** and **processed** variants. If not, generate the default processed plate only (no original variant).
+7. Background plates (`scripts/prepare_photo_background.py`): if the user uploaded a photo, cover and body use it — produce **original** and **processed** variants. If not, generate the default processed plate only (no original variant). If the host has an image tool, run recipe processing; if not or if generation fails, disclose, keep local plates, and still produce cover previews with `render_pages.py`.
 
-Image generation: host tool for illustration/background **with** real refs when matched; user photos follow the photo-background pipeline. Always composite final title/author text via `scripts/render_pages.py`. Brief: [assets/templates/cover-prompts/cover-generation.md](assets/templates/cover-prompts/cover-generation.md).
+Image generation: host tool for illustration/background **with** real refs when matched; user photos follow the photo-background pipeline. Missing image tools must not block cover previews, body pages, QA, or ZIP. Always composite final title/author text via `scripts/render_pages.py`. Brief: [assets/templates/cover-prompts/cover-generation.md](assets/templates/cover-prompts/cover-generation.md).
 
 Details: [references/cover-design.md](references/cover-design.md), [references/reference-library.md](references/reference-library.md), [references/brand-identity.md](references/brand-identity.md)
 
@@ -169,7 +169,7 @@ If text does not fit → **add pages**, never cut copy.
 
 Process:
 1. Paginate by semantic units (no fixed page count).
-2. Background plates: uploaded photo → original + processed for **cover and body**; no photo → default processed only. Typeset with `render_pages.py` on the chosen plate.
+2. Background plates: uploaded photo → original + processed for **cover and body**; no photo → default processed only. Prompt-process when the host can generate; otherwise disclose and typeset on local plates. Typeset with `render_pages.py` on the chosen plate.
 3. Check built-in visual library `catalog.json` again. Empty catalog → skip; otherwise retrieve theme-relevant refs only. Never pretend assets exist.
 4. Choose visual strategy from topic (tech / business / reflection / knowledge / story / data). Not every page needs imagery.
 5. Preview **three** distinct editorial styles on a representative page; user picks one. Keep this three-style mechanism unchanged.
@@ -219,7 +219,7 @@ Alternate path when the user uploads photos for art posters (does **not** replac
 
 1. Inspect each photo (`scripts/photo_to_poster/inspect_photo.py`); host vision adds subject notes.
 2. Recommend 3 of 12 styles from [assets/photo-to-poster/prompt-catalog.json](assets/photo-to-poster/prompt-catalog.json); user picks apply-all or per-photo.
-3. For **each** photo separately: combine [base-prompt.md](assets/photo-to-poster/prompts/base-prompt.md) + recipe; generate art with host image tool if available (disclose if not); never batch multiple photos into one generation call.
+3. For **each** photo separately: combine [base-prompt.md](assets/photo-to-poster/prompts/base-prompt.md) + recipe; generate art with host image tool if available (disclose if not); never batch multiple photos into one generation call. Missing image tools block only poster art composition, not carousel typesetting.
 4. Compose with `compose_poster.py` — top = original pixels, bottom = art; ratio from catalog.
 5. Validate + export ZIP (`validate_poster.py`, `export_posters.py`). Local output under `.idea-to-visual/photo-to-poster-output/` (gitignored).
 
@@ -234,7 +234,7 @@ Run from skill root `.agents/skills/yihang-idea-to-visual/` (or pass absolute pa
 | `scripts/build_thought_index.py` | Scan thought library → incremental `catalog.json` |
 | `scripts/build_reference_index.py` | Scan visual library → incremental `catalog.json` |
 | `scripts/retrieve_cover_references.py` | STEP 03: retrieve + verify openable cover refs |
-| `scripts/prepare_photo_background.py` | User photo → background job (must run before typesetting) |
+| `scripts/prepare_photo_background.py` | User photo → background job + local plates (must run before typesetting) |
 | `scripts/create_contact_sheet.py` | Thumbnail contact sheets with IDs |
 | `scripts/render_pages.py` | JSON layout → PNG (text + shapes + images) |
 | `scripts/validate_project.py` | Integrity / size / mapping QA |
@@ -270,7 +270,7 @@ Details: [references/brand-identity.md](references/brand-identity.md)
 | Text editing / titles / planning | Always available |
 | Precise Chinese typography | `render_pages.py` + system fonts |
 | Illustration / photo generation | Only if host agent exposes a real image tool |
-| No image tool | Programmatic backgrounds + demo/reference assets; disclose limit |
+| No image tool | Local/programmatic plates; disclose limit; continue cover, body, QA, ZIP |
 | Network size / fact checks | Prefer live sources when online; otherwise label uncertainty |
 | Thought library retrieval | Method cards + catalog; never fabricate page citations |
 | Photo-to-Poster | Available; art generation only if host image tool exists; compose/validate always local |

@@ -42,3 +42,5 @@
 3. Chinese title/body only via `render_pages.py`.
 4. Cover and body pages share the same plate policy for this project.
 5. No-upload mode: do not invent an original-photo variant.
+6. Keep the prompt-processing step. Use it only when the host has a real image tool.
+7. If the host cannot generate, or generation fails: disclose, use local plates from `prepare_photo_background.py`, and continue typesetting. Never call a local wash a prompt-processed plate.

@@ -11,7 +11,7 @@ Source: `signals-instruments-darkroom-safelight-bay` (Impeccable catalog). Chose
 ## Surfaces
 
 - `README.md` / `README.en.md` — public product face; banner + timer-card install + station table
-- Banner asset: `docs/assets/readme-banner.png`
+- Banner asset: `docs/assets/readme-banner.svg`
 
 ## Color
 

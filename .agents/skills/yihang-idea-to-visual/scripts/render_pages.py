@@ -132,6 +132,9 @@ def resolve_font(
     )
 
 
+CJK_NO_LINE_START = set("。，、；：？！）》」』】〕〗…")
+
+
 def wrap_text(
     text: str,
     font: ImageFont.ImageFont,
@@ -158,7 +161,8 @@ def wrap_text(
         for ch in paragraph:
             trial = current + ch
             bbox = draw.textbbox((0, 0), trial, font=font)
-            if bbox[2] - bbox[0] <= max_width:
+            fits = bbox[2] - bbox[0] <= max_width
+            if fits or (current and ch in CJK_NO_LINE_START):
                 current = trial
             else:
                 if current:

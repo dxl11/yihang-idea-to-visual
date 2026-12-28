@@ -5,6 +5,13 @@ All notable changes to **Idea to Visual** / Skill `yihang-idea-to-visual` are do
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.3] — 2026-12-28
+
+### Changed
+- README redesigned as a bilingual darkroom-editorial product page, with SVG brand assets and DEMO showcase renders from the project engines.
+- Keep prompt-based photo processing when the host has an image tool.
+- If the host cannot generate, or generation fails, write local plates and continue cover/body typesetting, QA, and ZIP. Local plates are never labeled as prompt-processed.
+
 ## [1.3.2] — 2026-12-28
 
 ### Added

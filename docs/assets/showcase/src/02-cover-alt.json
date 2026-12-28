@@ -1,0 +1,79 @@
+{
+  "template_id": "artistic-journal",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "colors": {
+    "background": "#F3EEE6",
+    "text": "#141210",
+    "primary": "#D6451D",
+    "secondary": "#DDD4C6"
+  },
+  "typography": {
+    "cjk_font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+    "title_size": 64,
+    "body_size": 30,
+    "caption_size": 22,
+    "line_spacing": 1.38
+  },
+  "layout": {
+    "margin": 88
+  },
+  "shapes": [
+    {
+      "type": "rect",
+      "box": [
+        88,
+        980,
+        992,
+        1288
+      ],
+      "fill": "#161210"
+    }
+  ],
+  "images": [],
+  "text_blocks": [
+    {
+      "text": "DEMO  ·  COVER B",
+      "x": 88,
+      "y": 160,
+      "size": 22,
+      "max_width": 800,
+      "bottom_limit": 210,
+      "color": "#D6451D"
+    },
+    {
+      "text": "暗房里，观点先显影，\n文字后成页。",
+      "x": 88,
+      "y": 280,
+      "size": 52,
+      "max_width": 900,
+      "bottom_limit": 560,
+      "line_spacing": 1.25
+    },
+    {
+      "text": "EXPOSE  →  DEVELOP  →  FIX",
+      "x": 120,
+      "y": 1040,
+      "size": 28,
+      "max_width": 840,
+      "bottom_limit": 1100,
+      "color": "#F3EEE6"
+    },
+    {
+      "text": "第二套封面结构，仅用于展示。",
+      "x": 120,
+      "y": 1128,
+      "size": 24,
+      "max_width": 840,
+      "bottom_limit": 1200,
+      "color": "#C8C0B4"
+    }
+  ],
+  "folio": {
+    "text": "DEMO",
+    "x": 88,
+    "y": 1348
+  }
+}

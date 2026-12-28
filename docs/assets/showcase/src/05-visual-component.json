@@ -1,0 +1,135 @@
+{
+  "template_id": "editorial-minimal",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "colors": {
+    "background": "#F3EEE6",
+    "text": "#141210",
+    "primary": "#D6451D",
+    "secondary": "#DDD4C6"
+  },
+  "typography": {
+    "cjk_font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+    "title_size": 64,
+    "body_size": 30,
+    "caption_size": 22,
+    "line_spacing": 1.38
+  },
+  "layout": {
+    "margin": 88
+  },
+  "shapes": [
+    {
+      "type": "rect",
+      "box": [
+        88,
+        280,
+        500,
+        620
+      ],
+      "fill": "#161210"
+    },
+    {
+      "type": "rect",
+      "box": [
+        540,
+        280,
+        992,
+        620
+      ],
+      "fill": "#D6451D"
+    },
+    {
+      "type": "rect",
+      "box": [
+        88,
+        660,
+        992,
+        664
+      ],
+      "fill": "#141210"
+    },
+    {
+      "type": "rect",
+      "box": [
+        88,
+        980,
+        340,
+        984
+      ],
+      "fill": "#D6451D"
+    }
+  ],
+  "images": [],
+  "text_blocks": [
+    {
+      "text": "DEMO  ·  VISUAL COMPONENTS",
+      "x": 88,
+      "y": 160,
+      "size": 22,
+      "max_width": 900,
+      "bottom_limit": 210,
+      "color": "#8A847A"
+    },
+    {
+      "text": "01  EXPOSE",
+      "x": 120,
+      "y": 360,
+      "size": 32,
+      "max_width": 340,
+      "bottom_limit": 420,
+      "color": "#F3EEE6"
+    },
+    {
+      "text": "审阅观点",
+      "x": 120,
+      "y": 430,
+      "size": 24,
+      "max_width": 340,
+      "bottom_limit": 480,
+      "color": "#C8C0B4"
+    },
+    {
+      "text": "05  DRY",
+      "x": 572,
+      "y": 360,
+      "size": 32,
+      "max_width": 380,
+      "bottom_limit": 420,
+      "color": "#F3EEE6"
+    },
+    {
+      "text": "校验并交付",
+      "x": 572,
+      "y": 430,
+      "size": 24,
+      "max_width": 380,
+      "bottom_limit": 480,
+      "color": "#F3EEE6"
+    },
+    {
+      "text": "信息图由同一套排版引擎绘制：色块、编号、短句。它不是外部设计软件截图。",
+      "x": 88,
+      "y": 720,
+      "size": 30,
+      "max_width": 900,
+      "bottom_limit": 940,
+      "line_spacing": 1.45
+    },
+    {
+      "text": "WASH 阶段把标题、封面和内页收成同一画布。",
+      "x": 88,
+      "y": 1020,
+      "size": 28,
+      "max_width": 900,
+      "bottom_limit": 1120
+    }
+  ],
+  "folio": {
+    "text": "DEMO  /  GRID",
+    "x": 88,
+    "y": 1348
+  }
+}

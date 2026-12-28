@@ -41,8 +41,8 @@ Not every page needs an image. Imagery serves the text.
 
 Same policy as STEP 03. Details: [photo-background.md](photo-background.md).
 
-- **User uploaded a photo:** body pages use that photo as the plate. Prepare **original** (fit 3:4, no stretch) **and** **processed** (built-in prompts + native image reference). Do not skip the original variant.
-- **No upload:** default generated plate only. Do not invent an original-photo background.
+- **User uploaded a photo:** body pages use that photo as the plate. Prepare **original** (fit 3:4, no stretch) **and** **processed** (built-in prompts + native image reference). Do not skip the original variant. If the host cannot generate images, disclose and typeset on the local original/fallback plate.
+- **No upload:** default generated plate only. Do not invent an original-photo background. If generation is unavailable, use the local default plate and continue.
 
 Typeset with `render_pages.py`. This is not Photo-to-Poster.
 

@@ -1,0 +1,81 @@
+{
+  "template_id": "editorial-minimal",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "colors": {
+    "background": "#F3EEE6",
+    "text": "#141210",
+    "primary": "#D6451D",
+    "secondary": "#DDD4C6"
+  },
+  "typography": {
+    "cjk_font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+    "title_size": 64,
+    "body_size": 30,
+    "caption_size": 22,
+    "line_spacing": 1.38
+  },
+  "layout": {
+    "margin": 88
+  },
+  "shapes": [
+    {
+      "type": "rect",
+      "box": [
+        0,
+        0,
+        18,
+        1440
+      ],
+      "fill": "#D6451D"
+    },
+    {
+      "type": "rect",
+      "box": [
+        88,
+        168,
+        280,
+        172
+      ],
+      "fill": "#141210"
+    }
+  ],
+  "images": [],
+  "text_blocks": [
+    {
+      "text": "DEMO  ·  COVER DESIGN",
+      "x": 88,
+      "y": 196,
+      "size": 22,
+      "max_width": 880,
+      "bottom_limit": 240,
+      "color": "#8A847A"
+    },
+    {
+      "text": "把想法做成\n可发布的图文",
+      "x": 88,
+      "y": 420,
+      "size": 78,
+      "max_width": 900,
+      "bottom_limit": 820,
+      "line_spacing": 1.18,
+      "color": "#141210"
+    },
+    {
+      "text": "示例文章，不是真实用户稿件。",
+      "x": 88,
+      "y": 1180,
+      "size": 26,
+      "max_width": 860,
+      "bottom_limit": 1240,
+      "color": "#8A847A"
+    }
+  ],
+  "folio": {
+    "text": "00  /  DEMO",
+    "x": 88,
+    "y": 1348
+  }
+}

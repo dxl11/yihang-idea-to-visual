@@ -31,7 +31,7 @@ User uploads one or more personal photos and wants artistic 3:4 posters driven b
 5. For each photo independently:
    - Load `base-prompt.md` + selected recipe.
    - If host image tool exists: generate art panel using **only this photo** as reference (prefer bottom-focused / full art then crop).
-   - If no image tool: state the limitation; do not fake generation.
+   - If no image tool: state the limitation; do not fake generation. Poster composition waits for a real art panel. Carousel typesetting in the same project still continues with local plates.
    - `compose_poster.py --photo … --art … --ratio-top <from catalog>`.
    - `validate_poster.py` on the PNG.
 6. Show each poster separately. Allow single-photo regenerate without touching others.

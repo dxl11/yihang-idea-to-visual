@@ -9,6 +9,8 @@
     "no_upload_processed_only": true,
     "no_upload_forbids_original_variant": true,
     "native_image_reference_required_for_processed_from_user_photo": true,
+    "prompt_processing_requires_host_image_tool": true,
+    "no_image_tool_continues_with_local_plates": true,
     "text_via_render_pages_only": true
   },
   "base_prompt": "base-prompt.md",

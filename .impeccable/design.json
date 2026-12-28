@@ -10,7 +10,7 @@
     "tray-white": "#f7f3ea"
   },
   "assets": {
-    "readmeBanner": "docs/assets/readme-banner.png"
+    "readmeBanner": "docs/assets/readme-banner.svg"
   },
   "buildPath": "code"
 }

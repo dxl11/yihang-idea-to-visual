@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img" aria-labelledby="flowTitle flowDesc">
+  <title id="flowTitle">Darkroom workflow - EXPOSE DEVELOP FIX WASH DRY</title>
+  <desc id="flowDesc">Five-stage editorial pipeline from thought review to export.</desc>
+  <rect width="1600" height="600" fill="#F3EEE6"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#D6451D"/>
+  <text x="64" y="64" fill="#8A847A" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3">03  /  THE DARKROOM</text>
+  <text x="64" y="112" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" font-weight="700">FIVE STATIONS. ONE PIPELINE.</text>
+  <text x="64" y="148" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="18">从曝光观点，到干燥交付。</text>
+  <path d="M120 292 H1480" stroke="#141210" stroke-width="2" fill="none"/>
+  <g>
+    <rect x="64" y="188" width="268" height="332" fill="#F3EEE6" stroke="#141210" stroke-width="1.5"/>
+    <rect x="64" y="188" width="268" height="10" fill="#D6451D"/>
+    <text x="84" y="236" fill="#D6451D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">01</text>
+    <text x="84" y="278" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">EXPOSE</text>
+    <text x="84" y="310" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16">思想审阅</text>
+    <line x1="84" y1="332" x2="312" y2="332" stroke="#DDD4C6"/>
+    <text x="84" y="364" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">Thought Reviewer</text>
+    <text x="84" y="396" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">理解观点，多视角审阅。</text>
+    <text x="84" y="420" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">可跳过，不强迫结论。</text>
+    <circle cx="120" cy="292" r="7" fill="#D6451D"/>
+  </g>
+  <g>
+    <rect x="360" y="228" width="268" height="332" fill="#161210"/>
+    <text x="380" y="276" fill="#D6451D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">02</text>
+    <text x="380" y="318" fill="#F3EEE6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">DEVELOP</text>
+    <text x="380" y="350" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16">文章润色</text>
+    <line x1="380" y1="372" x2="608" y2="372" stroke="#3A332C"/>
+    <text x="380" y="404" fill="#F3EEE6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">Content Refinement</text>
+    <text x="380" y="436" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">保留立场，把表达写清楚。</text>
+    <text x="380" y="460" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">确认后进入锁定。</text>
+    <circle cx="416" cy="292" r="7" fill="#F3EEE6"/>
+  </g>
+  <g>
+    <rect x="656" y="188" width="268" height="332" fill="#F3EEE6" stroke="#141210" stroke-width="1.5"/>
+    <rect x="656" y="188" width="10" height="332" fill="#D6451D"/>
+    <text x="684" y="236" fill="#D6451D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">03</text>
+    <text x="684" y="278" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">FIX</text>
+    <text x="684" y="310" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16">文章锁定</text>
+    <line x1="684" y1="332" x2="904" y2="332" stroke="#DDD4C6"/>
+    <text x="684" y="364" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">Article Lock</text>
+    <text x="684" y="396" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">原文完整性保护。</text>
+    <text x="684" y="420" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">禁止擅自删改与总结。</text>
+    <circle cx="712" cy="292" r="7" fill="#D6451D"/>
+  </g>
+  <g>
+    <rect x="952" y="228" width="268" height="332" fill="#F3EEE6" stroke="#141210" stroke-width="1.5"/>
+    <text x="972" y="276" fill="#D6451D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">04</text>
+    <text x="972" y="318" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">WASH</text>
+    <text x="972" y="350" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16">封面与图文</text>
+    <line x1="972" y1="372" x2="1200" y2="372" stroke="#DDD4C6"/>
+    <text x="972" y="404" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">Cover and Editorial</text>
+    <text x="972" y="436" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">标题、封面、语义分页。</text>
+    <text x="972" y="460" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">中文只由 Pillow 排版。</text>
+    <circle cx="1008" cy="292" r="7" fill="#141210"/>
+  </g>
+  <g>
+    <rect x="1248" y="188" width="288" height="332" fill="#F3EEE6" stroke="#141210" stroke-width="1.5"/>
+    <rect x="1248" y="510" width="288" height="10" fill="#D6451D"/>
+    <text x="1268" y="236" fill="#D6451D" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">05</text>
+    <text x="1268" y="278" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">DRY</text>
+    <text x="1268" y="310" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16">审核与交付</text>
+    <line x1="1268" y1="332" x2="1516" y2="332" stroke="#DDD4C6"/>
+    <text x="1268" y="364" fill="#141210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">Review and Export</text>
+    <text x="1268" y="396" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">质检、顺序 PNG、ZIP。</text>
+    <text x="1268" y="420" fill="#5C574F" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14">状态可恢复，阶段不跳过。</text>
+    <circle cx="1304" cy="292" r="7" fill="#D6451D"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="220" viewBox="0 0 1600 220" role="img" aria-labelledby="capTitle">
+  <title id="capTitle">Think, write, art direct, compose, export</title>
+  <rect width="1600" height="220" fill="#161210"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="48" y="58" fill="#D6451D" font-size="13" letter-spacing="2">01</text>
+    <text x="48" y="96" fill="#F3EEE6" font-size="26" font-weight="700">THINK</text>
+    <text x="48" y="128" fill="#C8C0B4" font-size="14">Thought Reviewer</text>
+    <text x="48" y="168" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13">理解思想，审阅观点。</text>
+    <text x="360" y="58" fill="#D6451D" font-size="13" letter-spacing="2">02</text>
+    <text x="360" y="96" fill="#F3EEE6" font-size="26" font-weight="700">WRITE</text>
+    <text x="360" y="128" fill="#C8C0B4" font-size="14">Content Refinement</text>
+    <text x="360" y="168" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13">保留立场，优化表达。</text>
+    <text x="672" y="58" fill="#D6451D" font-size="13" letter-spacing="2">03</text>
+    <text x="672" y="96" fill="#F3EEE6" font-size="26" font-weight="700">ART DIRECT</text>
+    <text x="672" y="128" fill="#C8C0B4" font-size="14">Cover Design</text>
+    <text x="672" y="168" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13">从视觉概念到封面。</text>
+    <text x="1008" y="58" fill="#D6451D" font-size="13" letter-spacing="2">04</text>
+    <text x="1008" y="96" fill="#F3EEE6" font-size="26" font-weight="700">COMPOSE</text>
+    <text x="1008" y="128" fill="#C8C0B4" font-size="14">Editorial Design</text>
+    <text x="1008" y="168" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13">语义分页，中文排版。</text>
+    <text x="1320" y="58" fill="#D6451D" font-size="13" letter-spacing="2">05</text>
+    <text x="1320" y="96" fill="#F3EEE6" font-size="26" font-weight="700">EXPORT</text>
+    <text x="1320" y="128" fill="#C8C0B4" font-size="14">Production</text>
+    <text x="1320" y="168" fill="#C8C0B4" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13">校验、版本、ZIP。</text>
+  </g>
+  <g stroke="#3A332C" stroke-width="1">
+    <line x1="328" y1="36" x2="328" y2="184"/>
+    <line x1="640" y1="36" x2="640" y2="184"/>
+    <line x1="976" y1="36" x2="976" y2="184"/>
+    <line x1="1288" y1="36" x2="1288" y2="184"/>
+  </g>
+</svg>

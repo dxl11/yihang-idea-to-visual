@@ -80,37 +80,23 @@ def test_no_duplicate_cursor_skills_tree():
 def test_section_order_markers_present():
     """Both READMEs follow the agreed top-level section sequence."""
     markers_cn = [
-        "## 1. 项目名称和介绍",
-        "## 2. 项目核心定位",
-        "## 3. 核心功能",
-        "## 4. 一键安装命令",
-        "## 5. Cursor 项目级和全局安装",
-        "## 6. Thought Reviewer（思想审阅）",
-        "## 7. 完整创作工作流",
-        "## 8. 视觉参考库介绍",
-        "## 9. 个人品牌视觉系统",
-        "## 10. 使用示例",
-        "## 11. 更新与卸载",
-        "## 12. 项目目录",
-        "## 13. 贡献指南",
-        "## 14. 版权与隐私说明",
+        "## 01 — HERO",
+        "## 02 — THE IDEA",
+        "## 03 — THE DARKROOM",
+        "## 04 — THE WORKS",
+        "## 05 — THE WORKFLOW",
+        "## 06 — THOUGHT REVIEWER",
+        "## 07 — VISUAL SYSTEM",
+        "## 08 — PHOTO TO POSTER",
+        "## 09 — INSTALLATION",
+        "## 10 — HOW TO USE",
+        "## 11 — PROJECT STRUCTURE",
+        "## 12 — DOCUMENTATION",
+        "## 13 — PRIVACY & LICENSE",
+        "## 14 — FAQ",
+        "## 15 — CONTRIBUTING",
     ]
-    markers_en = [
-        "## 1. Project name and introduction",
-        "## 2. Core positioning",
-        "## 3. Core features",
-        "## 4. One-command install",
-        "## 5. Cursor project vs global install",
-        "## 6. Thought Reviewer",
-        "## 7. Full creative workflow",
-        "## 8. Visual reference library",
-        "## 9. Personal brand visual system",
-        "## 10. Usage examples",
-        "## 11. Update and uninstall",
-        "## 12. Repository layout",
-        "## 13. Contributing",
-        "## 14. Copyright and privacy",
-    ]
+    markers_en = list(markers_cn)
     cn = README_CN.read_text(encoding="utf-8")
     en = README_EN.read_text(encoding="utf-8")
     positions_cn = [cn.index(m) for m in markers_cn]

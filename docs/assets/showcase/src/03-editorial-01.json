@@ -1,0 +1,49 @@
+{
+  "template_id": "editorial-minimal",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "colors": {
+    "background": "#F3EEE6",
+    "text": "#141210",
+    "primary": "#D6451D",
+    "secondary": "#DDD4C6"
+  },
+  "typography": {
+    "cjk_font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+    "title_size": 64,
+    "body_size": 30,
+    "caption_size": 22,
+    "line_spacing": 1.38
+  },
+  "layout": {
+    "margin": 88
+  },
+  "shapes": [],
+  "images": [],
+  "text_blocks": [
+    {
+      "text": "DEMO  ·  01  内容为什么会断在半路",
+      "x": 88,
+      "y": 160,
+      "size": 34,
+      "max_width": 900,
+      "bottom_limit": 240
+    },
+    {
+      "text": "这是一篇明确标记为 DEMO 的示例文章，只用来展示中文分页与排版。\n\n想法出现之后，审阅、成稿、标题、封面和排版常常彼此断开。作者把时间耗在格式上，观点反而来不及被检验。\n\nIdea to Visual 把这条链路收成一次暗房流程：先曝光观点，再显影文字，然后定影锁定。",
+      "x": 88,
+      "y": 280,
+      "size": 30,
+      "max_width": 900,
+      "bottom_limit": 1260,
+      "line_spacing": 1.48
+    }
+  ],
+  "folio": {
+    "text": "01  /  DEMO",
+    "x": 88,
+    "y": 1348
+  }
+}

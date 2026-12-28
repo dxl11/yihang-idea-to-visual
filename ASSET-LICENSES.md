@@ -70,7 +70,7 @@ The built-in visual reference library under
 `.agents/skills/yihang-idea-to-visual/assets/visual-reference-library/`
 currently ships **empty** (directories + empty `catalog.json` only). Do not commit third-party scraped images there.
 
-README banner `docs/assets/readme-banner.png` is an original darkroom-theme illustration generated for this project (MIT). Prompt provenance is embedded in the PNG and mirrored in `docs/assets/readme-banner.png.json`.
+README visual assets under `docs/assets/` — `readme-banner.svg`, `darkroom-workflow.svg`, `capability-strip.svg`, and the DEMO pages in `docs/assets/showcase/` — are original works for this project (MIT). Showcase PNGs are produced by `render_pages.py` and `compose_poster.py` and are labeled DEMO.
 
 ---
 

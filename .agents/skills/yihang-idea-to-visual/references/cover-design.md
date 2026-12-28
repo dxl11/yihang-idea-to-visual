@@ -91,6 +91,7 @@ Cover uses the same plate policy as body pages ([photo-background.md](photo-back
 
 - User photo uploaded → **original + processed** cover previews (both).
 - No user photo → default processed plate only; no original variant.
+- Host has an image tool → attempt recipe processing. No tool / generation failed → disclose, typeset on local plates, and still produce the three cover previews.
 
 Library refs (if any) inform design language; they do not replace this plate policy.
 
@@ -106,7 +107,7 @@ Library refs (if any) inform design language; they do not replace this plate pol
 
 | Layer | Owner |
 |---|---|
-| Illustration, abstract BG, decorative art | Host image tool **with** `reference_image_paths` when matched; else programmatic / disclose no-ref |
+| Illustration, abstract BG, decorative art | Host image tool **with** `reference_image_paths` when matched; else local plates / disclose no-ref and continue |
 | Title, author, logo text, folio | `scripts/render_pages.py` only |
 
 Never ask an image model to paint the final Chinese title as typography.

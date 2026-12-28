@@ -122,6 +122,20 @@ def test_missing_image_errors(tmp_path: Path):
         render.render_page(design, tmp_path / "x.png", base_dir=tmp_path)
 
 
+@pytest.mark.skipif(CJK_FONT is None, reason="No CJK font installed on host")
+def test_cjk_punctuation_stays_with_previous_line():
+    from PIL import Image, ImageDraw, ImageFont
+
+    font = ImageFont.truetype(CJK_FONT, size=32)
+    image = Image.new("RGB", (400, 200), (255, 255, 255))
+    draw = ImageDraw.Draw(image)
+    sample = "真正拉开差距的，常常是后者能否持续发生。"
+    width = 280
+    lines = render.wrap_text(sample, font, width, draw)
+    assert lines
+    assert not any(line.startswith("。") or line.startswith("，") for line in lines)
+
+
 def test_list_templates_cli():
     import subprocess
 

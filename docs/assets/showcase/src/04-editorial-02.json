@@ -1,0 +1,49 @@
+{
+  "template_id": "modern-technology",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "colors": {
+    "background": "#F3EEE6",
+    "text": "#141210",
+    "primary": "#D6451D",
+    "secondary": "#DDD4C6"
+  },
+  "typography": {
+    "cjk_font_path": "C:\\Windows\\Fonts\\msyh.ttc",
+    "title_size": 64,
+    "body_size": 30,
+    "caption_size": 22,
+    "line_spacing": 1.38
+  },
+  "layout": {
+    "margin": 88
+  },
+  "shapes": [],
+  "images": [],
+  "text_blocks": [
+    {
+      "text": "DEMO  ·  02  锁定之后只做排版",
+      "x": 88,
+      "y": 200,
+      "size": 34,
+      "max_width": 900,
+      "bottom_limit": 280
+    },
+    {
+      "text": "文章锁定后，正文不得被删改、总结或压缩。文字放不下，就增加页面。\n\n封面和内页使用同一画布。中文标题与正文由 render_pages.py 绘制，不交给图像模型写字。\n\n本页同样是 DEMO，用来展示另一套正文结构。",
+      "x": 88,
+      "y": 320,
+      "size": 30,
+      "max_width": 900,
+      "bottom_limit": 1260,
+      "line_spacing": 1.48
+    }
+  ],
+  "folio": {
+    "text": "02  /  DEMO",
+    "x": 88,
+    "y": 1348
+  }
+}
