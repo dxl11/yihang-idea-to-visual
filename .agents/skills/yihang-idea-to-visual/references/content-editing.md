@@ -51,15 +51,13 @@ On each meaningful revision:
 
 When the user confirms satisfaction:
 
-1. Write `content/final-article.md`.
-2. Record version id + timestamp in `history/versions.json`.
-3. Set status `article_locked`.
-4. Ask whether to enter title creation. **Do not auto-advance.**
+1. Lock with `scripts/project_state_machine.py lock-article --confirm`. The script writes `content/final-article.md`, SHA-256, version snapshot, and status `article_locked`.
+2. Ask whether to enter title creation. **Do not auto-advance.**
 
 ## Unlocking later
 
 If the user later changes locked article text:
 
-1. Create a new article version.
+1. Run `revise-article --confirm --reason "..."`.
 2. Explicitly warn that title, cover, and editorial pages may need re-confirmation.
-3. Downgrade dependent locks in `state.json` as needed.
+3. After the new draft is confirmed, lock again to create `article_v00N+1`. Old snapshots stay in `history/articles/`.

@@ -25,6 +25,7 @@ REFERENCE_FILES = [
     "brand-identity.md",
     "reference-library.md",
     "photo-background.md",
+    "state-machine.md",
     "review-and-revision.md",
     "quality-and-export.md",
 ]
@@ -38,6 +39,7 @@ SCRIPTS = [
     "render_pages.py",
     "validate_project.py",
     "package_export.py",
+    "project_state_machine.py",
 ]
 
 PHOTO_TO_POSTER_SCRIPTS = [

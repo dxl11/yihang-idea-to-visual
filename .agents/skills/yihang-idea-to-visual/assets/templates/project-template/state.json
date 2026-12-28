@@ -17,5 +17,10 @@
     "cover": false,
     "editorial": false
   },
+  "article_sha256": null,
+  "article_locked_at": null,
+  "article_metadata": null,
+  "last_operation_id": null,
+  "resume_hint": null,
   "notes": "Copy this folder into .idea-to-visual/projects/<name>/ to start. Begin with Thought Reviewer unless the user skips."
 }

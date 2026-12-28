@@ -100,6 +100,6 @@ Optional fields in `state.json`: `thought_mode`, `thought_skipped` (boolean).
 
 ## Exit criteria
 
-- **Ready:** user confirms → `thought_ready` → ask to enter STEP 01 (`article_review`).
-- **Skip:** user requests direct polish → `article_review` (record skip in notes if useful).
+- **Ready:** user confirms → state-machine `transition --to thought_ready --confirm` → ask to enter STEP 01 (`article_review`).
+- **Skip:** user requests direct polish → `transition --to article_review --skip-thought` (record skip in notes if useful).
 - **Continue dialogue:** stay on `thought_review`; do not polish yet.

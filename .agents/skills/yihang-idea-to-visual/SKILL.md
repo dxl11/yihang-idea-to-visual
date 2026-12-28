@@ -66,6 +66,7 @@ Load only what the current stage needs:
 | Body editorial design | [references/editorial-design.md](references/editorial-design.md) |
 | Brand layers | [references/brand-identity.md](references/brand-identity.md) |
 | Visual library | [references/reference-library.md](references/reference-library.md) |
+| State machine | [references/state-machine.md](references/state-machine.md) |
 | Review / revisions | [references/review-and-revision.md](references/review-and-revision.md) |
 | QA / ZIP export | [references/quality-and-export.md](references/quality-and-export.md) |
 
@@ -86,10 +87,10 @@ Create/continue projects under:
   pages/page-manifest.json
   output/cover/ | pages/
   export/final-export.zip
-  history/versions.json
+  history/versions.json | operations.jsonl | articles/
 ```
 
-Copy structure from [assets/templates/project-template/](assets/templates/project-template/) when starting.
+Copy structure from [assets/templates/project-template/](assets/templates/project-template/) or run `scripts/project_state_machine.py --project <dir> init`.
 
 ### Stage status values
 
@@ -98,10 +99,11 @@ Use exactly one primary status in `state.json`:
 `thought_review` → `thought_ready` → `article_review` → `article_locked` → `title_review` → `title_locked` → `platform_selected` → `cover_preview` → `cover_locked` → `editorial_preview` → `editorial_locked` → `pages_generated` → `review` → `finalized` → `exported`
 
 Rules:
+- Mutate status only via `scripts/project_state_machine.py`. Details: [references/state-machine.md](references/state-machine.md).
 - User confirmation required before status advances.
 - Do not skip unconfirmed stages **except** Thought Reviewer when the user explicitly skips it (`thought_review` → `article_review`).
-- New chats must read `state.json` and resume.
-- Article edits create a new version; warn that title/cover/editorial may need re-confirmation.
+- New chats must read `state.json` and resume (`recover` if the file is corrupt).
+- Article lock writes SHA-256 + version; silent overwrite is forbidden. Edits create a new version; warn that title/cover/editorial may need re-confirmation.
 - Page revisions keep history; do not wipe prior outputs.
 
 ## Workflow overview
@@ -276,7 +278,7 @@ Details: [references/brand-identity.md](references/brand-identity.md)
 ## Resume checklist
 
 On every turn after the first:
-1. Locate project path / `state.json`.
-2. Confirm locked artifacts still exist.
+1. Locate project path / `state.json`; run state-machine `get` or `recover`.
+2. Confirm locked artifacts still exist, including `article_sha256` when the article is locked.
 3. Continue from the current status only.
 4. Refuse stage skips without user confirmation (Thought Reviewer skip is allowed when explicit).

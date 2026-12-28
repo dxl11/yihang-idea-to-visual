@@ -60,6 +60,14 @@
       },
       "additionalProperties": false
     },
-    "notes": { "type": "string" }
+    "notes": { "type": "string" },
+    "article_sha256": { "type": ["string", "null"] },
+    "article_locked_at": { "type": ["string", "null"] },
+    "article_metadata": {
+      "type": ["object", "null"],
+      "additionalProperties": true
+    },
+    "last_operation_id": { "type": ["string", "null"] },
+    "resume_hint": { "type": ["string", "null"] }
   }
 }
