@@ -1,0 +1,46 @@
+{
+  "version": "1.1",
+  "skill_id": "yihang-idea-to-visual",
+  "module": "photo-background",
+  "purpose": "Cover and body pages share the same background-plate policy. User upload: original plate + processed plate. No upload: processed default only.",
+  "rules": {
+    "cover_and_body_use_same_plate_policy": true,
+    "user_upload_offers_original_and_processed": true,
+    "no_upload_processed_only": true,
+    "no_upload_forbids_original_variant": true,
+    "native_image_reference_required_for_processed_from_user_photo": true,
+    "text_via_render_pages_only": true
+  },
+  "base_prompt": "base-prompt.md",
+  "default_no_upload_style": "04-default-generated",
+  "styles": [
+    {
+      "id": "01-soft-editorial",
+      "name_zh": "柔和编辑背景",
+      "prompt_path": "01-soft-editorial.md",
+      "requires_user_photo": true,
+      "best_for": ["lifestyle", "cafe", "still-life", "reflection-essay"]
+    },
+    {
+      "id": "02-film-atmosphere",
+      "name_zh": "胶片氛围背景",
+      "prompt_path": "02-film-atmosphere.md",
+      "requires_user_photo": true,
+      "best_for": ["mood", "travel", "personal-essay"]
+    },
+    {
+      "id": "03-airy-wash",
+      "name_zh": "浅色水洗背景",
+      "prompt_path": "03-airy-wash.md",
+      "requires_user_photo": true,
+      "best_for": ["long-copy overlay", "cover-lower-band", "high-text-density"]
+    },
+    {
+      "id": "04-default-generated",
+      "name_zh": "默认生成背景（无用户原图）",
+      "prompt_path": "04-default-generated.md",
+      "requires_user_photo": false,
+      "best_for": ["no-upload", "neutral-editorial"]
+    }
+  ]
+}

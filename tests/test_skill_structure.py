@@ -24,6 +24,7 @@ REFERENCE_FILES = [
     "editorial-design.md",
     "brand-identity.md",
     "reference-library.md",
+    "photo-background.md",
     "review-and-revision.md",
     "quality-and-export.md",
 ]
@@ -32,6 +33,7 @@ SCRIPTS = [
     "build_thought_index.py",
     "build_reference_index.py",
     "retrieve_cover_references.py",
+    "prepare_photo_background.py",
     "create_contact_sheet.py",
     "render_pages.py",
     "validate_project.py",
@@ -172,8 +174,11 @@ def test_script_help(script):
         [sys.executable, str(SKILL_DIR / "scripts" / script), "--help"],
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         timeout=30,
         check=False,
     )
     assert proc.returncode == 0
-    assert "usage:" in proc.stdout.lower() or "usage:" in proc.stderr.lower()
+    combined = f"{proc.stdout or ''}{proc.stderr or ''}".lower()
+    assert "usage:" in combined

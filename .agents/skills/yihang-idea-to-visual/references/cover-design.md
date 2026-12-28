@@ -85,6 +85,15 @@ Keep confirmation gates. Iterate on request. Lock only on approval → `cover_lo
 
 ---
 
+## Background plates
+
+Cover uses the same plate policy as body pages ([photo-background.md](photo-background.md)):
+
+- User photo uploaded → **original + processed** cover previews (both).
+- No user photo → default processed plate only; no original variant.
+
+Library refs (if any) inform design language; they do not replace this plate policy.
+
 ## Empty / no-match branches
 
 | Mode | Behavior |

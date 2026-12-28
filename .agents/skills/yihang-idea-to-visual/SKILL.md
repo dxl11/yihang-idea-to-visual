@@ -11,7 +11,7 @@ license: MIT
 compatibility: Requires Python 3.10+ with Pillow for local PNG rendering; optional host image-generation tools when available.
 metadata:
   author: yihang
-  version: "1.3.1"
+  version: "1.3.2"
   product: Idea to Visual
   product_alias: Yihang Idea to Visual
 ---
@@ -47,6 +47,7 @@ Core promise: the user focuses on thinking and expression; this skill handles th
 10. Do not invent citations or ship copyrighted full books in the public repo. Prefer method cards; mark unverified claims as uncertain.
 11. Thought Reviewer may be **skipped** when the user asks to go straight to polish. Never force multi-round debate.
 12. Photo-to-Poster: **one photo → one poster**; never collage/grid/merge photos; top band uses real source pixels; default canvas 1080×1440 (3:4).
+13. Cover **and** body share one background-plate policy. User uploaded a photo → offer **original plate + processed plate** (both). No upload → **default processed plate only**, never a fake original. See [photo-background.md](references/photo-background.md).
 
 ## Progressive references
 
@@ -57,6 +58,7 @@ Load only what the current stage needs:
 | Thought review | [references/thought-reviewer.md](references/thought-reviewer.md) |
 | Thinking methods | [references/thinking-frameworks.md](references/thinking-frameworks.md) |
 | Photo-to-Poster | [references/photo-to-poster.md](references/photo-to-poster.md) |
+| User photo → page background | [references/photo-background.md](references/photo-background.md) |
 | Article editing | [references/content-editing.md](references/content-editing.md) |
 | Titles | [references/title-generation.md](references/title-generation.md) |
 | Platform / size | [references/platform-profiles.md](references/platform-profiles.md) |
@@ -149,8 +151,9 @@ Details: [references/title-generation.md](references/title-generation.md)
 4. Analyze theme + brand kit + **pixel-level** design language of loaded refs (or disclose no-ref branch).
 5. Propose **3 structurally distinct** cover directions (not recolors). Each logs REF-ids used + borrowed language. Content-driven styles; keep the three-direction mechanism.
 6. Produce three full cover previews; iterate; lock cover; ask before STEP 04. Do not alter locked article/title.
+7. Background plates (`scripts/prepare_photo_background.py`): if the user uploaded a photo, cover and body use it — produce **original** and **processed** variants. If not, generate the default processed plate only (no original variant).
 
-Image generation: host tool for illustration/background **with** real refs when matched; always composite final title/author text via `scripts/render_pages.py`. Brief: [assets/templates/cover-prompts/cover-generation.md](assets/templates/cover-prompts/cover-generation.md).
+Image generation: host tool for illustration/background **with** real refs when matched; user photos follow the photo-background pipeline. Always composite final title/author text via `scripts/render_pages.py`. Brief: [assets/templates/cover-prompts/cover-generation.md](assets/templates/cover-prompts/cover-generation.md).
 
 Details: [references/cover-design.md](references/cover-design.md), [references/reference-library.md](references/reference-library.md), [references/brand-identity.md](references/brand-identity.md)
 
@@ -164,11 +167,12 @@ If text does not fit → **add pages**, never cut copy.
 
 Process:
 1. Paginate by semantic units (no fixed page count).
-2. Check built-in visual library `catalog.json` again. Empty catalog → skip; otherwise retrieve theme-relevant refs only. Never pretend assets exist.
-3. Choose visual strategy from topic (tech / business / reflection / knowledge / story / data). Not every page needs imagery.
-4. Preview **three** distinct editorial styles on a representative page; user picks one. Keep this three-style mechanism unchanged.
-5. Build Design Profile (fonts, colors, margins, grid, folio, signature). Cover and body styles may differ but must stay brand-coherent.
-6. Generate full set via page JSON + `scripts/render_pages.py`. Record contiguous text fragments in `page-manifest.json` for integrity checks.
+2. Background plates: uploaded photo → original + processed for **cover and body**; no photo → default processed only. Typeset with `render_pages.py` on the chosen plate.
+3. Check built-in visual library `catalog.json` again. Empty catalog → skip; otherwise retrieve theme-relevant refs only. Never pretend assets exist.
+4. Choose visual strategy from topic (tech / business / reflection / knowledge / story / data). Not every page needs imagery.
+5. Preview **three** distinct editorial styles on a representative page; user picks one. Keep this three-style mechanism unchanged.
+6. Build Design Profile (fonts, colors, margins, grid, folio, signature). Cover and body styles may differ but must stay brand-coherent.
+7. Generate full set via page JSON + `scripts/render_pages.py`. Record contiguous text fragments in `page-manifest.json` for integrity checks.
 
 Templates: `editorial-minimal`, `modern-technology`, `artistic-journal` (see [assets/templates/editorial-layouts/](assets/templates/editorial-layouts/)).
 
@@ -228,6 +232,7 @@ Run from skill root `.agents/skills/yihang-idea-to-visual/` (or pass absolute pa
 | `scripts/build_thought_index.py` | Scan thought library → incremental `catalog.json` |
 | `scripts/build_reference_index.py` | Scan visual library → incremental `catalog.json` |
 | `scripts/retrieve_cover_references.py` | STEP 03: retrieve + verify openable cover refs |
+| `scripts/prepare_photo_background.py` | User photo → background job (must run before typesetting) |
 | `scripts/create_contact_sheet.py` | Thumbnail contact sheets with IDs |
 | `scripts/render_pages.py` | JSON layout → PNG (text + shapes + images) |
 | `scripts/validate_project.py` | Integrity / size / mapping QA |

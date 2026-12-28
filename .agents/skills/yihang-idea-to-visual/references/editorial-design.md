@@ -37,6 +37,15 @@ Do not fix page count (e.g. not always 7).
 
 Not every page needs an image. Imagery serves the text.
 
+## Background plates (cover and body)
+
+Same policy as STEP 03. Details: [photo-background.md](photo-background.md).
+
+- **User uploaded a photo:** body pages use that photo as the plate. Prepare **original** (fit 3:4, no stretch) **and** **processed** (built-in prompts + native image reference). Do not skip the original variant.
+- **No upload:** default generated plate only. Do not invent an original-photo background.
+
+Typeset with `render_pages.py`. This is not Photo-to-Poster.
+
 ## Three style previews
 
 1. Pick a representative body page.
